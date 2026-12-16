@@ -177,3 +177,11 @@ button:hover {
     background: #df4866;
 }
 
+
+input:invalid {
+    box-shadow: none;
+}
+
+input:user-invalid {
+    border: 1px solid #FF1010;
+}
